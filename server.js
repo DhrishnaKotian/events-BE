@@ -2,7 +2,7 @@ require("dotenv").config();
 
 let express = require("express");
 let cors = require("cors");
-let bookingroutes = require("./routes/bookingroutes");
+let bookingroutes = require("./routes/bookingRoutes");
 
 let app = express();
 app.use(cors());
